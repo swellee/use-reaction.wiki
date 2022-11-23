@@ -1,4 +1,4 @@
-Welcome to the `**use-reaction**`! the **minimal modulized state framework** for React based on pure hooks.
+Welcome to **use-reaction**!  the **minimal modulized state framework** for React based on pure hooks.
 
 ***
 
