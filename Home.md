@@ -9,3 +9,19 @@ well, I have a principle here:
 1. one page was divided into minor components, but most of these components need to read/write shared data.
 2. one flow was divided into several steps, but most of these step-page need to read/write shared data.
 3. different pages relay on some shared data, eg. app's many page need to read user's info.
+if you run into one of or most of the situations above, I think it's time to use framework to get a better develop experience.
+
+***
+
+## What framework do you need?
+hmm, there're several well known react state managers, such as:
+`redux` a predictable state container, together with a large ecosystem.
+`mobx` a library that makes state management simple and scalable by transparently applying functional reactive programming. 
+`recoil`, `jotai`, and some others alike.
+those libs are very good to speed up develop efficiency.
+## Why `use-reaction` ?
+you got me, yes, there's a "but" here.
+redux, mobx are good but a bit too heavy.
+recoil, jotai are much lighter and easier, but a bit too free and open to modity data.
+I woke up one day and had a realization: why not bring the modularized concept from traditional software regulations to web application?
+once I worked as a game developer years ago, I adopt 
