@@ -15,9 +15,9 @@ if you run into one of or most of the situations above, I think it's time to use
 
 ## What framework do you need?
 hmm, there're several well known react state managers, such as:
-`redux` a predictable state container, together with a large ecosystem.
-`mobx` a library that makes state management simple and scalable by transparently applying functional reactive programming. 
-`recoil`, `jotai`, and some others alike.
+- `redux` a predictable state container, together with a large ecosystem.
+- `mobx` a library that makes state management simple and scalable by transparently applying functional reactive programming. 
+- `recoil`, `jotai`, and some others alike.
 those libs are very good to speed up develop efficiency.
 ## Why `use-reaction` ?
 you got me, yes, there's a "but" here.
