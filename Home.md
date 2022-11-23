@@ -24,4 +24,17 @@ you got me, yes, there's a "but" here.
 redux, mobx are good but a bit too heavy.
 recoil, jotai are much lighter and easier, but a bit too free and open to modity data.
 I woke up one day and had a realization: why not bring the modularized concept from traditional software regulations to web application?
-once I worked as a game developer years ago, I adopt 
+once I worked as a game developer years ago, I adopt policies in development:
+1. divide the app into multi parts.
+2. each parts is a module.
+3. modules are relatively independent.
+4. different modules can share data, but in a limited way.
+according to these thoghts, together with the feature of React, I eventually built this lib : `use-reaction`.
+
+***
+## What's the core feature of `use-reaction`
+- Pure React `just react hooks` 
+- Small Size `100 lines code`
+- Small Api `easy to learn`
+- modulized `devide your states to business units so easy to manage and keep it safe from one another`
+- chrome-dev-tool like redux, there's also a `chrome dev tool to view your module store and action history(in dev mode)`
