@@ -231,7 +231,7 @@ npm i use-reaction
 2. `useProvider` - return the Provider used to wrap your app's root component
     - -----
 ### handle module data and changes in UI:
-1. `useModel` - retrive the {***store***, ***doAction***, ***resetModel***} of given model instance
+1. `useModel` - retrive the {***store***, ***doAction***, ***resetModel***，**doFunction**} of given model instance
    1. `store` - the store of this model
    2. `doAction` - the action trigger, accept 3 params, these are:
       - ***action*** - the function (normal or PromiseLike), which can return changed part of model's Interface, or return nothing, or return `justBack(data)` to avoid modify store
